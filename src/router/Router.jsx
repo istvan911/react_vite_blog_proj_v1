@@ -18,14 +18,12 @@ import Logout from '../pages/Logout'
 import PostDetail from '../pages/PostDetail'
 import Register from '../pages/Register'
 import UserProfile from '../pages/UserProfile'
-import Cookie from '../components/Cookie'
 
 export default function Router() {
   return (
     <>
     <BrowserRouter>
         <ScrollToTop/>
-        <Cookie />
         <Header/>
             <Routes>
             <Route path={`${import.meta.env.BASE_URL}`} element={<Home />}/>

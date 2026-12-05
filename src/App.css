@@ -316,7 +316,7 @@ h1,h2,h3,p{
         display: none; /* hidden by default on large screens */
     }
     .nav-toggle-button:hover{
-      color: #FFD700;
+      /*color: #FFD700;*/
     }
     
     /* Mobile menu styling */

@@ -4,6 +4,7 @@
 
     export default defineConfig({
         plugins: [react()],
+        base: '/react_vite_blog_proj_v1/',
         define: {
             global: 'window' // vagy 'this' is, ha szükséges
         },

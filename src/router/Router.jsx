@@ -18,8 +18,6 @@ import Logout from '../pages/Logout'
 import PostDetail from '../pages/PostDetail'
 import Register from '../pages/Register'
 import UserProfile from '../pages/UserProfile'
-import GDPR from '../pages/GDPR'
-import ASZF from '../pages/ASZF'
 import Cookie from '../components/Cookie'
 
 export default function Router() {
@@ -43,8 +41,7 @@ export default function Router() {
             <Route path={`${import.meta.env.BASE_URL}posts/:id`} element={<PostDetail />}/>
             <Route path={`${import.meta.env.BASE_URL}register`} element={<Register />}/>
             <Route path={`${import.meta.env.BASE_URL}profile/:id`} element={<UserProfile />}/>
-            <Route path={`${import.meta.env.BASE_URL}aszf`} element={<ASZF />}/>
-            <Route path={`${import.meta.env.BASE_URL}gdpr`} element={<GDPR />}/>
+
             <Route path={`${import.meta.env.BASE_URL}*`} element={<ErrorPage errorMessage={'Hibás URL! Használd a menüt a navigáláshoz!'} />}/>
             </Routes>
         <Footer/>

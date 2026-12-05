@@ -13,7 +13,7 @@ export default function Logout() {
 
   const handleCancel = () => {
     setIsOpen(false);
-    /*navigate(`${import.meta.env.BASE_URL}`);*/
+    navigate(`${import.meta.env.BASE_URL}`);
   };
 
   return (

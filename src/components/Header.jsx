@@ -38,10 +38,10 @@ export default function Header() {
 
           {/* Menu for larger screens */}
           <ul className={`nav-menu ${menuOpen ? 'open' : ''}`}>
-            <li><Link to={'/myposts/1'}>Profilom</Link></li>
-            {/*<li><Link to={'/create'}>Poszt létrehozása</Link></li>*/}
-            <li><Link to={'/authors'}>Szerzők</Link></li>
-            <li><Link to={'/logout'}>Kijelentkezés</Link></li>
+            <li><Link to={`${import.meta.env.BASE_URL}/myposts/1`}>Profilom</Link></li>
+            {/*<li><Link to={`${import.meta.env.BASE_URL}/create`}>Poszt létrehozása</Link></li>*/}
+            <li><Link to={`${import.meta.env.BASE_URL}/authors`}>Szerzők</Link></li>
+            <li><Link to={`${import.meta.env.BASE_URL}/logout`}>Kijelentkezés</Link></li>
           </ul>
 
           {/* Menu toggle button */}

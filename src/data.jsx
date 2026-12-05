@@ -6,7 +6,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "1",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 1,
     },
     {
@@ -15,7 +15,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
         createdAt: "2023-09-10",
         userId: "2",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 2,
     },
     {
@@ -24,7 +24,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "3",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 3,
       },
       {
@@ -33,7 +33,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "4",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 4,
       },
       {
@@ -42,7 +42,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "5",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 5,
       },
       {
@@ -51,7 +51,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "1",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 6,
       },
       {
@@ -60,7 +60,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "2",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 7,
       },
       {
@@ -69,7 +69,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "3",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 8,
       },
       {
@@ -78,7 +78,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "4",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 9,
       },
       {
@@ -87,7 +87,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "5",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 10,
       },
       {
@@ -96,7 +96,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "1",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 1,
       },
       {
@@ -105,7 +105,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "2",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 2,
       },
       {
@@ -114,7 +114,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "3",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 3,
       },
       {
@@ -123,7 +123,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "4",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 4,
       },
       {
@@ -132,7 +132,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "5",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 5,
       },
       {
@@ -141,7 +141,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "1",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 6,
       },
       {
@@ -150,7 +150,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "2",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 7,
       },
       {
@@ -159,7 +159,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "3",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 8,
       },
       {
@@ -168,7 +168,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "1",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 9,
       },
       {
@@ -177,7 +177,7 @@ const posts =
         content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur necessitatibus dicta esse obcaecati eaque. Magni commodi atque eligendi et incidunt qui id expedita molestiae dignissimos, tenetur cupiditate. Tenetur laboriosam inventore enim voluptatibus excepturi, eveniet soluta, modi vero vel similique ut rem. Natus tenetur optio dolor similique veniam perferendis molestiae inventore. Obcaecati excepturi a veritatis ea totam voluptates mollitia porro impedit doloremque laborum, explicabo fugit sint illum cupiditate qui doloribus culpa consequatur tempora accusantium aperiam sit repellat! Sequi sed nobis eius quibusdam quidem quasi incidunt similique architecto quos? Doloribus, deleniti est veniam distinctio veritatis minima dolor. Voluptate quia nihil doloribus quos?",
         createdAt: "2023-09-10",
         userId: "1",
-        image: "/images/header1.jpg",
+        image: `${import.meta.env.BASE_URL}/images/header1.jpg`,
         categoryId: 10,
       }
 ]
@@ -192,7 +192,7 @@ const authors = [
     "role": "USER",
     "email": "johndoe@example.com",
     "phone": "+36201234567",
-    "profilePicture": "/images/profile.jpg",
+    "profilePicture": `${import.meta.env.BASE_URL}/images/profile.jpg`,
     "bio": "John egy lelkes blogger, aki szeret technológiai témákról írni és új dolgokat tanulni."
   },
   {
@@ -204,7 +204,7 @@ const authors = [
     "role": "ADMIN",
     "email": "janedoe@example.com",
     "phone": "+36701234567",
-    "profilePicture": "/images/profile3.jpg",
+    "profilePicture": `${import.meta.env.BASE_URL}/images/profile3.jpg`,
     "bio": "Jane a csapat adminisztrátora, akinek szenvedélye a közösségek építése és az emberek támogatása."
   },
   {
@@ -216,7 +216,7 @@ const authors = [
     "role": "USER",
     "email": "peter.szabo@example.com",
     "phone": "+36301234567",
-    "profilePicture": "/images/profile1.jpg",
+    "profilePicture": `${import.meta.env.BASE_URL}/images/profile1.jpg`,
     "bio": "Péter fiatal és ambiciózus író, aki a kreatív tartalomkészítést helyezi előtérbe."
   },
   {
@@ -228,7 +228,7 @@ const authors = [
     "role": "MODERATOR",
     "email": "anna.nagy@example.com",
     "phone": "+36401234567",
-    "profilePicture": "/images/profile4.jpg",
+    "profilePicture": `${import.meta.env.BASE_URL}/images/profile4.jpg`,
     "bio": "Anna tapasztalt moderátor, aki gondoskodik a fórumok biztonságáról és barátságos légköréről."
   },
   {
@@ -240,7 +240,7 @@ const authors = [
     "role": "USER",
     "email": "test.user@example.com",
     "phone": "+36501234567",
-    "profilePicture": "/images/profile5.jpg",
+    "profilePicture": `${import.meta.env.BASE_URL}/images/profile5.jpg`,
     "bio": "Teszt Felhasználó a rendszerek teszteléséhez használt példa, aki mindig készen áll a tesztek futtatására."
   }
 ];

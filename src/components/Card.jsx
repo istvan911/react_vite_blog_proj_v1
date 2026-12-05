@@ -17,7 +17,7 @@ export default function Card({ id, image, title, description, date }) {
 
   // Eseménykezelő a kártya kattintásához
   const handleCardClick = () => {
-   navigate(`${import.meta.env.BASE_URL}/posts/${id}`);  // Navigálás az adott post részleteihez
+   navigate(`${import.meta.env.BASE_URL}posts/${id}`);  // Navigálás az adott post részleteihez
   };
 
   return (

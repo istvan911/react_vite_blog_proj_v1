@@ -32,16 +32,16 @@ export default function Header() {
     <>
       <nav>
         <div className="container nav-container">
-          <Link className="nav-logo" to={'/'}>
+          <Link className="nav-logo" to={`${import.meta.env.BASE_URL}`}>
             <h3>Logo</h3>
           </Link>
 
           {/* Menu for larger screens */}
           <ul className={`nav-menu ${menuOpen ? 'open' : ''}`}>
-            <li><Link to={`${import.meta.env.BASE_URL}/myposts/1`}>Profilom</Link></li>
+            <li><Link to={`${import.meta.env.BASE_URL}myposts/1`}>Profilom</Link></li>
             {/*<li><Link to={`${import.meta.env.BASE_URL}/create`}>Poszt létrehozása</Link></li>*/}
-            <li><Link to={`${import.meta.env.BASE_URL}/authors`}>Szerzők</Link></li>
-            <li><Link to={`${import.meta.env.BASE_URL}/logout`}>Kijelentkezés</Link></li>
+            <li><Link to={`${import.meta.env.BASE_URL}authors`}>Szerzők</Link></li>
+            <li><Link to={`${import.meta.env.BASE_URL}logout`}>Kijelentkezés</Link></li>
           </ul>
 
           {/* Menu toggle button */}

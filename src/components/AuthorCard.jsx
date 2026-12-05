@@ -7,7 +7,7 @@ const AuthorCard = ({ id, profileImage, name, bio}) => {
 
   const handleCardClick = () => {
     // Navigate to the /profile/:id page on click
-    navigate(`${import.meta.env.BASE_URL}/profile/${id}`);
+    navigate(`${import.meta.env.BASE_URL}profile/${id}`);
   };
 
   const truncateBio = (text) => {
